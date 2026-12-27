@@ -4,12 +4,6 @@
 using namespace std;
 
 int main() {
-    // Redirects cin to read from input.txt and cout to write to output.txt
-    #ifndef ONLINE_JUDGE
-        freopen("input.txt", "r", stdin);
-        freopen("output.txt", "w", stdout);
-    #endif
-
         int n;
         cin >> n;
         vector<int> a(n);
